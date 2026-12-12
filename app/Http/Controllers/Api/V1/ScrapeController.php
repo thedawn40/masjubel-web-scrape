@@ -16,11 +16,11 @@ class ScrapeController extends Controller
         $scrapers = [
             'scrape:hartadinata-gold',
             'scrape:sampoerna-gold',
-            'scrape:logam-mulia-gold',
             'scrape:ubs-gold',
             'scrape:kinghalim-gold',
             'scrape:galeri24-gold',
             'scrape:lotus-archi-gold',
+            'scrape:logam-mulia-gold',
         ];
 
         $failed = [];
